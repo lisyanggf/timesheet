@@ -2390,7 +2390,7 @@ window.validateRegularHours = validateRegularHours;
 
 // ==================== 初始化 ====================
 
-console.log('App.js initialized and running - Version 3.3.5 (2026-12-04T00:00:00Z)');
+console.log('App.js initialized and running - Version 3.3.6 (2026-12-11T00:00:00Z)');
 
 // 主要初始化
 document.addEventListener('DOMContentLoaded', function() {

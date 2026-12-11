@@ -1,4 +1,17 @@
 Module,Product,Zone,Product Module
+Dashboard,Customer Portal,Customer Portal,Customer Portal Dashboard
+Bookings,Customer Portal,Customer Portal,Customer Portal Bookings
+Shipments,Customer Portal,Customer Portal,Customer Portal Shipments
+Billing,Customer Portal,Customer Portal,Customer Portal Billing
+Documents,Customer Portal,Customer Portal,Customer Portal Documents
+Report,Customer Portal,Customer Portal,Customer Portal Report
+User Setting,Customer Portal,Customer Portal,Customer Portal User Setting
+Admin Console,Customer Portal,Customer Portal,Customer Portal Admin Console
+B2B management,Customer Portal,Customer Portal,Customer Portal B2B management
+Integration,Customer Portal,Customer Portal,Customer Portal Intergation
+Website,OEC Website,Customer Portal,OEC Website Website
+Quick Track,OEC Website,Customer Portal,OEC Website Quick Track
+Admin Console,OEC Website,Customer Portal,OEC Website Admin Console
 OP Module,Asia CW,ERP,Asia CW OP Module
 ACCT Module,Asia CW,ERP,Asia CW ACCT Module
 Master Data Module,Asia CW,ERP,Asia CW Master Data Module

@@ -3,7 +3,7 @@
 一個基於網頁的工時管理應用程式，支援多週工時記錄、自動驗證、CSV匯出匯入等功能。  
 *A web-based timesheet management application with multi-week support, automatic validation, and CSV import/export capabilities.*
 
-![Version](https://img.shields.io/badge/version-3.3.5-blue.svg)
+![Version](https://img.shields.io/badge/version-3.3.6-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Web-orange.svg)
 
@@ -131,7 +131,12 @@ timesheet/
 
 ## 📈 版本歷程 | Version History
 
-### v3.3.5 (2026-12-04) - Current
+### v3.3.6 (2026-12-11) - Current
+
+**參考代碼更新：**
+- 🔄 恢復 Customer Portal 區域（RD 團隊仍在使用）及其專案代碼、產品模組；v3.3.5 的 ERP / OA / Admin 更新全數保留
+
+### v3.3.5 (2026-12-04)
 
 **參考代碼更新：**
 - 🔄 依 `docs/ERP-TimeSheet_Name-template.xlsx` 更新專案代碼、產品模組與活動類型
@@ -249,4 +254,4 @@ in the Software without restriction...
 
 ---
 
-*最後更新: 2026-12-04 | Version 3.3.5*
+*最後更新: 2026-12-11 | Version 3.3.6*
